@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MLinux AI Tool</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico"/>
+<link rel="stylesheet" href="/static/style.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"/>
+</head>
+<body>
+
+<!-- ==================== TOASTS ==================== -->
+<div id="toast-container"></div>
+
+<!-- ==================== MAINTENANCE PAGE ==================== -->
+<div id="maintenance-page" style="display:none;">
+  <div class="maintenance-box">
+    <span class="maintenance-icon">🔧</span>
+    <div class="maintenance-title">Application Under Maintenance</div>
+    <div class="maintenance-sub">😉🤞 Application is in maintenance mode, please come back later</div>
+  </div>
+</div>
+
+<!-- ==================== LOGIN PAGE ==================== -->
+<div id="login-page" style="display:flex;">
+  <div class="login-box">
+    <span class="login-logo">🖥️</span>
+    <div class="app-title">MLinux AI Tool</div>
+    <div class="app-sub">Workforce Management Application</div>
+    <!-- Step 1: Enter Citrix ID -->
+    <div id="login-step1">
+      <input type="text" id="citrix-input" placeholder="Enter your Citrix ID" autocomplete="on"/>
+      <button class="btn-login" onclick="doLookup()">Check</button>
+    </div>
+    <!-- Step 2: Welcome card -->
+    <div id="login-step2" style="display:none;">
+      <div class="login-welcome" id="login-welcome-text"></div>
+      <div class="login-userid-label">Your Citrix ID</div>
+      <input type="text" id="citrix-display" class="login-userid-display" readonly/>
+      <button class="btn-login btn-keeplogin" onclick="doLogin()">Are you ready?  Keep Login</button>
+      <button class="btn-login-back" onclick="loginBack()">← Change ID</button>
+    </div>
+    <div class="login-error" id="login-error"></div>
+  </div>
+</div>
+
+<!-- ==================== APP PAGE ==================== -->
+<div id="app-page" style="display:none;flex-direction:column;height:100vh;">
+
+  <!-- Info Bar -->
+  <div class="info-bar">
+    <span class="status-msg" id="status-msg">Ready</span>
+    <span class="user-badge" id="user-badge"></span>
+  </div>
+
+  <!-- Body: sidebar + content -->
+  <div class="app-body">
+
+    <!-- ===== SIDEBAR ===== -->
+    <nav class="sidebar">
+      <div class="sidebar-logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">MLinux AI</span>
+        <div class="logo-user" id="sidebar-user"></div>
+      </div>
+
+      <div class="freeze-badge" id="freeze-badge">❄ FROZEN</div>
+
+      <button class="nav-btn active" onclick="showPage('process')" id="btn-process">
+        <span class="nav-icon">📋</span><span class="nav-label">Process</span>
+      </button>
+      <button class="nav-btn" onclick="showPage('schedule')" id="btn-schedule">
+        <span class="nav-icon">📅</span><span class="nav-label">Schedule</span>
+      </button>
+      <button class="nav-btn" onclick="showPage('requests')" id="btn-requests">
+        <span class="nav-icon">📝</span><span class="nav-label">Requests</span>
+      </button>
+      <button class="nav-btn" onclick="showPage('leaves')" id="btn-leaves">
+        <span class="nav-icon">📊</span><span class="nav-label">Leaves</span>
+      </button>
+      <button class="nav-btn" onclick="showPage('chat')" id="btn-chat">
+        <span class="nav-icon">💬</span><span class="nav-label">ChatBox</span>
+      </button>
+      <button class="nav-btn settings-btn hidden" onclick="showPage('settings')" id="btn-settings">
+        <span class="nav-icon">⚙️</span><span class="nav-label">Settings</span>
+      </button>
+
+      <div class="sidebar-bottom">
+        <button class="sidebar-name-btn" id="sidebar-name-btn" onclick="showInfo()">
+          <span id="sidebar-name-text">User</span>
+          <small>click here</small>
+        </button>
+        <button class="nav-btn logout-btn" onclick="doLogout()">
+          <span class="nav-icon">🚪</span><span class="nav-label">Logout</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ===== ABOUT / INFO MODAL ===== -->
+    <div class="modal-overlay hidden" id="info-modal" onclick="closeInfo()">
+      <div class="modal-panel" style="max-width:420px;max-height:80vh;" onclick="event.stopPropagation()">
+        <div class="modal-header">
+          <span>ℹ️ About MLinux AI Tool</span>
+          <button class="btn btn-secondary" style="padding:4px 12px;" onclick="closeInfo()">✕ Close</button>
+        </div>
+        <div class="modal-body" style="padding:20px;line-height:1.8;">
+          <p><strong>Developed by:</strong> Mahmoud Linux</p>
+          <p><strong>Contact:</strong> 01062846171</p>
+          <p><strong>Email:</strong> mahmoud20070@gmail.com</p>
+          <hr style="border-color:rgba(255,255,255,0.12);margin:14px 0;">
+          <p><strong>New Changes:</strong></p>
+          <ol style="padding-left:18px;margin-top:6px;">
+            <li>Added Chat System.</li>
+            <li>Improve Freeze/Pause App Feature.</li>
+            <li>Recreated Processes.</li>
+            <li>Added Ramadan Style &amp; UI/UX Improvements.</li>
+            <li>Added HC View.</li>
+            <li>Fixed All Bugs.</li>
+            <li>Unlocked Application place move.</li>
+            <li>Unlocked AI tool Analysis.</li>
+            <li>Rapid upload full Schedule.</li>
+            <li>AbsentRowdata Fully Generated from Tool.</li>
+          </ol>
+          <p style="margin-top:14px;color:var(--text-muted);">
+            rest feature coming soon — feel free to contact me if there's an issue!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+
+      <!-- ============ PROCESS PAGE ============ -->
+      <div class="page-section active" id="page-process">
+        <div class="card">
+          <h3>📋 Business Process Rules</h3>
+          <div class="process-content" id="process-content">
+            <div class="spinner"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ SCHEDULE PAGE ============ -->
+      <div class="page-section" id="page-schedule">
+        <div class="card">
+          <h3>📅 Schedule Management</h3>
+          <div class="sch-controls">
+            <div class="form-group">
+              <label>LOBs (Ctrl+click multi)</label>
+              <select id="sch-lob-list" class="sch-lob-list" multiple></select>
+            </div>
+            <div class="form-group">
+              <label>View</label>
+              <select id="sch-view" onchange="onSchViewChange()">
+                <option value="MTD">MTD — Full Month</option>
+                <option value="Day">Day</option>
+                <option value="Week">Week (7 days)</option>
+              </select>
+            </div>
+            <div class="form-group" id="sch-month-grp">
+              <label>Month</label>
+              <select id="sch-month"></select>
+            </div>
+            <div class="form-group hidden" id="sch-date-grp">
+              <label>Start Date</label>
+              <input type="text" class="datepicker" id="sch-date" placeholder="dd/mm/yyyy" readonly/>
+            </div>
+            <div class="form-group">
+              <label>Style</label>
+              <select id="sch-style">
+                <option value="New">New Style (rows by date)</option>
+                <option value="Old">Old Style (pivot by agent)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Schedule Type</label>
+              <select id="sch-type">
+                <option value="Planner">Planner Schedule</option>
+                <option value="Updated">Updated Schedule</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" onclick="generateSchedule()">⬇ Download CSV</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ REQUESTS PAGE ============ -->
+      <div class="page-section" id="page-requests">
+        <div class="tabs" id="req-tabs">
+          <button class="tab-btn active" id="tab-swap" onclick="showReqTab('swap')">🔄 Swap Shift</button>
+          <button class="tab-btn" id="tab-move" onclick="showReqTab('move')">↔ Move/Cancel</button>
+          <button class="tab-btn" id="tab-loe" onclick="showReqTab('loe')">⏱ LOE</button>
+          <button class="tab-btn" id="tab-absent" onclick="showReqTab('absent')">🏠 Absent</button>
+          <button class="tab-btn" id="tab-adherence" onclick="showReqTab('adherence')">📌 Adherence</button>
+          <button class="tab-btn hidden wf-only" onclick="showReqTab('updateshift')">✏ Update Shift(WF)</button>
+          <button class="tab-btn" id="tab-history" onclick="showReqTab('history')">📂 History</button>
+        </div>
+
+        <!-- SWAP SHIFT -->
+        <div class="tab-content active" id="req-swap">
+          <div class="card">
+            <h3>🔄 Swap Shift</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Swap Date</label>
+                <input type="text" class="datepicker" id="swap-date" placeholder="dd/mm/yyyy" readonly/>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+              <!-- Agent 1 -->
+              <div class="card" style="margin-bottom:0;">
+                <h3>Agent 1</h3>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label>Login ID</label>
+                    <input type="text" id="swap-login1" placeholder="Login ID" oninput="loadSwapAgent1()"/>
+                  </div>
+                </div>
+                <div class="agent-info-box" id="swap-agent1-info" style="display:none;">
+                  <div class="agent-info-item"><span class="label">Name</span><span class="val" id="s1-name">-</span></div>
+                  <div class="agent-info-item"><span class="label">LOB</span><span class="val" id="s1-lob">-</span></div>
+                  <div class="agent-info-item"><span class="label">TL</span><span class="val" id="s1-tl">-</span></div>
+                  <div class="agent-info-item"><span class="label">Batch</span><span class="val" id="s1-batch">-</span></div>
+                </div>
+                <div class="shift-grid" id="swap-shifts1"></div>
+              </div>
+              <!-- Agent 2 -->
+              <div class="card" style="margin-bottom:0;">
+                <h3>Agent 2</h3>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label>Login ID</label>
+                    <input type="text" id="swap-login2" placeholder="Login ID" oninput="loadSwapAgent2()"/>
+                  </div>
+                </div>
+                <div class="agent-info-box" id="swap-agent2-info" style="display:none;">
+                  <div class="agent-info-item"><span class="label">Name</span><span class="val" id="s2-name">-</span></div>
+                  <div class="agent-info-item"><span class="label">LOB</span><span class="val" id="s2-lob">-</span></div>
+                  <div class="agent-info-item"><span class="label">TL</span><span class="val" id="s2-tl">-</span></div>
+                  <div class="agent-info-item"><span class="label">Batch</span><span class="val" id="s2-batch">-</span></div>
+                </div>
+                <div class="shift-grid" id="swap-shifts2"></div>
+              </div>
+            </div>
+            <div class="form-row mt-16">
+              <button class="btn btn-primary" onclick="submitSwap()">Submit Swap</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- MOVE / CANCEL SHIFT -->
+        <div class="tab-content" id="req-move">
+          <div class="card">
+            <h3>↔ Move / Cancel Shift</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Request Type</label>
+                <select id="move-type" onchange="onMoveTypeChange()">
+                  <option value="Move Shift">Move Shift</option>
+                  <option value="Move OFF">Move OFF (swap with OFF day)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Date</label>
+                <input type="text" class="datepicker" id="move-date" placeholder="dd/mm/yyyy" readonly/>
+              </div>
+              <div class="form-group hidden" id="move-date2-grp">
+                <label>Second Date (OFF)</label>
+                <input type="text" class="datepicker" id="move-date2" placeholder="dd/mm/yyyy" readonly/>
+              </div>
+              <div class="form-group">
+                <label>Login ID</label>
+                <input type="text" id="move-login1" placeholder="Login ID" oninput="loadMoveAgent()"/>
+              </div>
+            </div>
+            <div class="agent-info-box" id="move-agent-info" style="display:none;">
+              <div class="agent-info-item"><span class="label">Name</span><span class="val" id="m-name">-</span></div>
+              <div class="agent-info-item"><span class="label">LOB</span><span class="val" id="m-lob">-</span></div>
+              <div class="agent-info-item"><span class="label">Current Shift</span><span class="val" id="m-shift">-</span></div>
+              <div class="agent-info-item"><span class="label">TL</span><span class="val" id="m-tl">-</span></div>
+            </div>
+            <div class="form-row" id="move-shift-grp">
+              <div class="form-group">
+                <label>New Shift</label>
+                <select id="move-newshift"></select>
+              </div>
+            </div>
+            <div class="form-row">
+              <button class="btn btn-primary" onclick="submitMove()">Submit</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- LOE -->
+        <div class="tab-content" id="req-loe">
+          <div class="card">
+            <h3>⏱ LOE — Leave of Engagement</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Date</label>
+                <input type="text" class="datepicker" id="loe-date" placeholder="dd/mm/yyyy" readonly/>
+              </div>
+              <div class="form-group">
+                <label>Login ID</label>
+                <input type="text" id="loe-login1" placeholder="Login ID" oninput="loadLoeAgent()"/>
+              </div>
+              <div class="form-group">
+                <label>LOE Type</label>
+                <select id="loe-type"></select>
+              </div>
+            </div>
+            <div class="agent-info-box" id="loe-agent-info" style="display:none;">
+              <div class="agent-info-item"><span class="label">Name</span><span class="val" id="loe-name">-</span></div>
+              <div class="agent-info-item"><span class="label">LOB</span><span class="val" id="loe-lob">-</span></div>
+              <div class="agent-info-item"><span class="label">Shift</span><span class="val" id="loe-shift">-</span></div>
+            </div>
+            <div class="form-row">
+              <button class="btn btn-primary" onclick="submitLoe()">Submit LOE</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABSENT JUSTIFICATION -->
+        <div class="tab-content" id="req-absent">
+          <div class="card">
+            <h3>🏠 Absent Justification</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Date</label>
+                <input type="text" class="datepicker" id="abs-date" placeholder="dd/mm/yyyy" readonly/>
+              </div>
+              <div class="form-group">
+                <label>Login ID</label>
+                <input type="text" id="abs-login1" placeholder="Login ID" oninput="loadAbsAgent()"/>
+              </div>
+              <div class="form-group">
+                <label>Absent Type</label>
+                <select id="abs-type">
+                  <option>No Show</option><option>Sick</option><option>Paternity</option>
+                  <option>Casual</option><option>Annual Exception</option>
+                  <option>Condolence</option><option>Maternity</option><option>Marriage</option>
+                </select>
+              </div>
+            </div>
+            <div class="agent-info-box" id="abs-agent-info" style="display:none;">
+              <div class="agent-info-item"><span class="label">Name</span><span class="val" id="abs-name">-</span></div>
+              <div class="agent-info-item"><span class="label">LOB</span><span class="val" id="abs-lob">-</span></div>
+              <div class="agent-info-item"><span class="label">Shift</span><span class="val" id="abs-shift">-</span></div>
+            </div>
+            <div class="form-row">
+              <button class="btn btn-primary" onclick="submitAbsent()">Submit</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ADHERENCE -->
+        <div class="tab-content" id="req-adherence">
+          <div class="card">
+            <h3>📌 Adherence</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Date</label>
+                <input type="text" class="datepicker" id="adh-date" placeholder="dd/mm/yyyy" readonly/>
+              </div>
+              <div class="form-group">
+                <label>Login ID</label>
+                <input type="text" id="adh-login1" placeholder="Login ID" oninput="loadAdhAgent()"/>
+              </div>
+              <div class="form-group">
+                <label>Consider Type</label>
+                <select id="adh-type" onchange="onAdhTypeChange()">
+                  <option>Tardy</option><option>Logout</option><option>Aux Break</option>
+                  <option>Aux SPV</option><option>Aux Coaching</option><option>Aux Meeting</option>
+                  <option>Aux Techincal</option><option>Aux Knowlage test</option>
+                  <option>Aux Briefing</option><option>Aux Training</option>
+                  <option>Aux Transcation</option><option>Aux Clerical</option>
+                </select>
+              </div>
+            </div>
+            <div class="agent-info-box" id="adh-agent-info" style="display:none;">
+              <div class="agent-info-item"><span class="label">Name</span><span class="val" id="adh-name">-</span></div>
+              <div class="agent-info-item"><span class="label">LOB</span><span class="val" id="adh-lob">-</span></div>
+              <div class="agent-info-item"><span class="label">Shift</span><span class="val" id="adh-shift">-</span></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Duration From</label>
+                <input type="time" id="adh-from" value="00:00"/>
+              </div>
+              <div class="form-group hidden" id="adh-to-grp">
+                <label>Duration To</label>
+                <input type="time" id="adh-to" value="00:00"/>
+              </div>
+              <button class="btn btn-primary" onclick="submitAdherence()">Submit</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- UPDATE SHIFT (WF only) -->
+        <div class="tab-content" id="req-updateshift">
+          <div class="card">
+            <h3>✏ Update Shift(WF) <span class="badge badge-pending" style="vertical-align:middle;">WF Only</span></h3>
+            <div class="form-row" style="gap:0.5rem;margin-bottom:1rem;">
+              <button class="btn btn-secondary" onclick="updClear()">🗑 Clear</button>
+              <button class="btn btn-secondary" onclick="updCopy()">📋 Copy</button>
+              <button class="btn btn-secondary" onclick="updPaste()">📥 Paste</button>
+              <button class="btn btn-primary"   onclick="updUpdate()">⚡ Update</button>
+              <button class="btn btn-secondary" onclick="openShiftRef()" title="Allowed shifts reference (WF)">📖 Eligible Shifts</button>
+            </div>
+            <div style="overflow-x:auto;">
+              <table class="upd-table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Login ID</th>
+                    <th>New Shift</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="upd-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- HISTORY / BACKLOG -->
+        <div class="tab-content" id="req-history">
+          <div class="card">
+            <h3>📂 Requests History / Backlog</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Month</label>
+                <select id="hist-month"></select>
+              </div>
+              <div class="form-group">
+                <label>Status</label>
+                <select id="hist-status">
+                  <option value="Pending">Pending</option>
+                  <option value="Done">Approved</option>
+                  <option value="Rejected">Rejected</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Login ID (optional)</label>
+                <input type="text" id="hist-loginid" placeholder="Filter by login"/>
+              </div>
+              <button class="btn btn-primary" onclick="loadTickets()">🔍 Get Tickets</button>
+            </div>
+
+            <!-- Approve / Reject controls (WF/Admin only) -->
+            <div id="tkt-actions" class="form-row hidden mt-8">
+              <div class="form-group hidden">
+                <label>WF Comment</label>
+                <input type="text" id="tkt-comment" placeholder="Optional comment"/>
+              </div>
+              <button class="btn btn-success btn-sm" onclick="approveSelected()">✔ Approve Selected</button>
+              <button class="btn btn-danger  btn-sm" onclick="rejectSelected()">✘ Reject Selected</button>
+            </div>
+
+            <div class="form-row mt-8" style="justify-content:space-between;align-items:center;">
+              <p class="text-muted" id="tkt-count" style="margin:0;"></p>
+              <button class="btn btn-secondary btn-sm" onclick="copyTickets()">📋 Copy Table</button>
+            </div>
+
+            <div class="table-wrap mt-8">
+              <table id="tkt-table">
+                <thead>
+                  <tr>
+                    <th><input type="checkbox" id="select-all-chk" onchange="toggleSelectAll()"/></th>
+                    <th class="tkt-th-sort" data-col="0"  onclick="sortTickets(0)">Date</th>
+                    <th class="tkt-th-sort" data-col="1"  onclick="sortTickets(1)">Category</th>
+                    <th class="tkt-th-sort" data-col="2"  onclick="sortTickets(2)">Item</th>
+                    <th class="tkt-th-sort" data-col="3"  onclick="sortTickets(3)">Q</th>
+                    <th class="tkt-th-sort" data-col="4"  onclick="sortTickets(4)">Request Time</th>
+                    <th class="tkt-th-sort" data-col="5"  onclick="sortTickets(5)">Request By</th>
+                    <th class="tkt-th-sort" data-col="6"  onclick="sortTickets(6)">ACD 1</th>
+                    <th class="tkt-th-sort" data-col="7"  onclick="sortTickets(7)">Old Shift 1</th>
+                    <th class="tkt-th-sort" data-col="8"  onclick="sortTickets(8)">New Shift 1</th>
+                    <th class="tkt-th-sort" data-col="9"  onclick="sortTickets(9)">ACD 2</th>
+                    <th class="tkt-th-sort" data-col="10" onclick="sortTickets(10)">Old Shift 2</th>
+                    <th class="tkt-th-sort" data-col="11" onclick="sortTickets(11)">New Shift 2</th>
+                    <th class="tkt-th-sort" data-col="12" onclick="sortTickets(12)">WFM Time</th>
+                    <th class="tkt-th-sort" data-col="13" onclick="sortTickets(13)">WFM By</th>
+                    <th class="tkt-th-sort" data-col="14" onclick="sortTickets(14)">Comment</th>
+                    <th class="tkt-th-sort" data-col="15" onclick="sortTickets(15)">Resolution</th>
+                  </tr>
+                </thead>
+                <tbody id="tkt-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /requests page -->
+
+      <!-- ============ LEAVES PAGE ============ -->
+      <div class="page-section" id="page-leaves">
+        <div class="card">
+          <h3>📊 Leaves &amp; HC Reports</h3>
+
+          <div class="form-row">
+            <!-- Report Type (leavesbox) -->
+            <div class="form-group">
+              <label>Report Type</label>
+              <select id="leaves-report-type" onchange="onLeaveTypeChange()">
+                <option value="" disabled selected>Choose Report Type</option>
+                <option value="Attendance Analysis">Attendance Analysis</option>
+                <option value="HC List">HC List</option>
+                <option value="Annual Credit Analysis">Annual Credit Analysis</option>
+                <option value="Shrinkage Analysis">Shrinkage Analysis</option>
+                <option value="FTE Analysis">FTE Analysis</option>
+                <option value="Capcity &amp; Hiring Plan Analysis">Capcity &amp; Hiring Plan Analysis</option>
+              </select>
+            </div>
+
+            <!-- Status Type — visible only when HC List (listtypestatus) -->
+            <div class="form-group hidden" id="leaves-status-grp">
+              <label>Status Type</label>
+              <select id="leaves-status">
+                <option value="All">All (Active + Resign)</option>
+                <option value="Active">Active</option>
+                <option value="Resign">Resign</option>
+              </select>
+            </div>
+
+            <!-- Month — visible for all non-HC-List types (listmonthabsent) -->
+            <div class="form-group hidden" id="leaves-month-grp">
+              <label>Month</label>
+              <select id="leaves-month"></select>
+            </div>
+
+            <!-- Generate button — hidden until a type is chosen -->
+            <div class="form-group hidden" id="leaves-generate-grp" style="align-self:flex-end;">
+              <button class="btn btn-primary" onclick="leavesreports()">⬇ Generate</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ============ CHAT PAGE ============ -->
+      <div class="page-section" id="page-chat">
+        <div class="chat-container">
+          <div class="chat-messages" id="chat-messages">
+            <p class="text-muted">Loading chat...</p>
+          </div>
+          <div class="chat-input-row">
+            <input type="text" id="chat-input" placeholder="Type a message..." onkeypress="chatKeyPress(event)"/>
+            <button class="btn btn-primary" onclick="sendChat()">Send ➤</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ SETTINGS PAGE (Admin) ============ -->
+      <div class="page-section" id="page-settings">
+        <div class="card">
+          <h3>⚙️ Settings <span class="badge badge-pending" style="vertical-align:middle;">Admin</span></h3>
+          <div class="settings-grid">
+
+            <!-- Freeze / Resume -->
+            <div class="card">
+              <h3>❄ Freeze / Resume App</h3>
+              <p class="text-muted" style="margin-bottom:12px;">Freeze pauses the app for all non-Admin users.</p>
+              <div class="flex-gap">
+                <button class="btn btn-danger" onclick="freezeApp()">❄ Freeze</button>
+                <button class="btn btn-success" onclick="unfreezeApp()">▶ Resume</button>
+              </div>
+            </div>
+
+            <!-- New Month -->
+            <div class="card">
+              <h3>📁 Create New Month</h3>
+              <div class="form-group">
+                <label>Month (e.g. Apr-25)</label>
+                <input type="text" id="new-month-input" placeholder="Apr-25"/>
+              </div>
+              <div class="mt-8">
+                <button class="btn btn-primary" onclick="createNewMonth()">Create Month</button>
+              </div>
+            </div>
+
+            <!-- Backup -->
+            <div class="card">
+              <h3>💾 Backup DB Month</h3>
+              <div class="form-group">
+                <label>Month</label>
+                <select id="backup-month"></select>
+              </div>
+              <div class="mt-8">
+                <button class="btn btn-warning" onclick="backupMonth()">💾 Backup</button>
+              </div>
+            </div>
+
+            <!-- Upload Schedule -->
+            <div class="card">
+              <h3>⬆ Upload Schedule</h3>
+              <div class="form-group">
+                <label>Month</label>
+                <select id="upload-sch-month"></select>
+              </div>
+              <div class="form-group mt-8">
+                <label>CSV / .linux File</label>
+                <input type="file" id="upload-sch-file" accept=".linux,.csv"/>
+              </div>
+              <div class="mt-8">
+                <button class="btn btn-primary" onclick="uploadSchedule()">Upload</button>
+              </div>
+            </div>
+
+            <!-- Update HC -->
+            <div class="card">
+              <h3>👥 Update HC (xlsx)</h3>
+              <div class="form-group">
+                <label>Month</label>
+                <select id="hc-update-month"></select>
+              </div>
+              <div class="form-group mt-8">
+                <label>HC Excel File (.xlsx)</label>
+                <input type="file" id="hc-update-file" accept=".xlsx"/>
+              </div>
+              <div class="mt-8">
+                <button class="btn btn-primary" onclick="updateHC()">Update HC</button>
+              </div>
+            </div>
+
+            <!-- Users -->
+            <div class="card">
+              <h3>👤 Users Management</h3>
+              <p class="text-muted" style="margin-bottom:12px;">Browse and edit the users settings file.</p>
+              <button class="btn btn-info" onclick="openUsersModal()">👥 Load Users</button>
+            </div>
+
+            <!-- Attendance Analysis -->
+            <div class="card">
+              <h3>📊 Attendance Analysis</h3>
+              <p class="text-muted" style="margin-bottom:12px;">Generate attendance Excel up to the selected date (reads existing CMS files).</p>
+              <div class="form-group">
+                <label>Date</label>
+                <input type="text" class="datepicker" id="att-date" placeholder="dd/mm/yyyy" readonly/>
+              </div>
+              <div class="mt-8">
+                <button class="btn btn-primary" onclick="runAttendance()">▶ Run Attendance</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /main-content -->
+  </div><!-- /app-body -->
+</div><!-- /app-page -->
+
+<!-- ==================== USERS MODAL ==================== -->
+<div id="users-modal" class="modal-overlay" style="display:none;" onclick="closeUsersModal(event)">
+  <div class="modal-panel" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <span>👤 Users Management — usersettings.linux</span>
+      <button class="modal-close" onclick="closeUsersModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="table-wrap">
+        <table id="users-table">
+          <thead id="users-thead"></thead>
+          <tbody id="users-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-success" onclick="addUserRow()">＋ Add Row</button>
+      <div style="flex:1;"></div>
+      <button class="btn btn-primary" onclick="saveUsers()">💾 Save Changes</button>
+      <button class="btn btn-danger" onclick="closeUsersModal()">✕ Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SHIFT REFERENCE MODAL ==================== -->
+<div id="shift-ref-modal" class="modal-overlay" style="display:none;" onclick="closeShiftRef(event)">
+  <div class="modal-panel" style="max-width:860px;height:auto;max-height:90vh;" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <span>📖 Allowed Shifts Reference <span style="font-size:0.75rem;font-weight:400;color:var(--text-muted);">(WF users)</span></span>
+      <button class="modal-close" onclick="closeShiftRef()">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="font-size:0.78rem;color:var(--text-muted);margin-bottom:1rem;">Click any shift to copy it to clipboard. Read-only reference.</p>
+      <div id="shift-ref-grid" class="shift-ref-grid"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

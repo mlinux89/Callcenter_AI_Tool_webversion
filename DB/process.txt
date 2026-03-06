@@ -1,0 +1,3 @@
+Approved	Rejected	Pending
+
+-1 = ignore

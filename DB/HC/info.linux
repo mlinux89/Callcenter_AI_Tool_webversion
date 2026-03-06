@@ -1,0 +1,612 @@
+HC Code,LOB,Title,Sub Title,Status,Last Status Type,ATT Type,Account,Grade,Stage Advisor
+Available_Admin,Administration,Administration,-,Active,IN,-,Etisalat Misr,7,-
+Available_Altamayouz_Evo,Altamayouz,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Altamayouz_Manager,Altamayouz,Manager,-,Active,IN,-,-,11,-
+Available_Altamayouz_OP,Altamayouz,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Auto Dialer,Auto Dialer,Analyst,-,Active,IN,-,Etisalat Misr,7,-
+Available_Blended_Evo,SR Consumer,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Blended_Manager,SR Consumer,Manager,-,Active,IN,-,-,11,-
+Available_Blended_OP,SR Consumer,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Budget Manager,Budget,Manager,-,Active,IN,-,-,1213,-
+Available_Budget Senior Specialist,Budget,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Available_Budget Specialist,Budget,Specialist,-,Active,IN,-,EGS,7,-
+Available_Budget SPV,Budget,Supervisor,-,Active,IN,-,EGS,9,-
+Available_Ceased_Evo,Ceased,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Ceased_Manager,Ceased,Manager,-,Active,IN,-,-,11,-
+Available_Ceased_OP,Ceased,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Collection_ Sr Manager,Collection,Sr.Manager,-,Active,IN,-,Etisalat Misr,1213,-
+Available_Collection_Evo,Collection,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Collection_Manager,Collection,Manager,-,Active,IN,-,-,11,-
+Available_Collection_OP,Collection,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_E&money BO_OP,E&money BO,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_E&money FL_OP,E&money FL,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_E&Money_Manager,E&Money,Manager,-,Active,IN,-,-,11,-
+Available_ERM_Evo,Altamayouz,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_ERM_OP,Altamayouz,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Head Of Operation,HOD,Director,-,Active,IN,-,Etisalat Misr,15,-
+Available_Head_SR&RCB,SR Consumer& SR Prestige & RCB,Head,-,Active,IN,-,-,14,-
+Available_Head_Telesales,Telesales,Head,-,Active,IN,-,-,14,-
+Available_Head_UAT,UAT,Head,-,Active,IN,-,-,14,-
+Available_Head_Universal&Non telecom&IS&E&money,Universal&Non telecom&IS&E&money,Head,-,Active,IN,-,-,14,-
+Available_HR_Specialist,HR,Specialist,-,Active,IN,-,Etisalat Misr,7,-
+Available_HR_Sr.Specialist,HR,Sr.Specialist,-,Active,IN,-,Etisalat Misr,8,-
+Available_IS_Evo,IS,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_IS_Manager,IS,Manager,-,Active,IN,-,-,11,-
+Available_IS_OP,IS,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_IT Admin,IT,Admin,-,Active,IN,-,Etisalat Misr,-,-
+Available_IT Senior Admin,IT,Sr.Admin,-,Active,IN,-,Etisalat Misr,10,-
+Available_IT Senior Specialist,IT,Sr.Specialist,-,Active,IN,-,Etisalat Misr,8,-
+Available_IT Specialist,IT,Specialist,-,Active,IN,-,Etisalat Misr,7,-
+Available_IT_Specialist,IT,Specialist,-,Active,IN,-,Etisalat Misr,7,-
+Available_Manager_MIS,MIS,Manager,-,Active,IN,-,-,11,-
+Available_MIS Manager,MIS,Manager,-,Active,IN,-,-,11,-
+Available_MIS-Specialist,MIS,Specialist,-,Active,IN,-,EGS,7,-
+Available_MIS-Sr.Specialist,MIS,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Available_Non Telecom_Evo,Non Telecom,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Non Telecom_Manager,Non Telecom,Manager,-,Active,IN,-,-,11,-
+Available_Non Telecom_OP,Non Telecom,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Non Voice_Evo,Non Voice,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Non Voice_Manager,Non Voice,Manager,-,Active,IN,-,-,11,-
+Available_Non Voice_OP,Non Voice,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Office boy,Administration,Office boy,-,Active,IN,-,Etisalat Misr,34,-
+Available_Operation Manager_Blended,SR Consumer,Manager,-,Active,IN,-,-,11,-
+Available_Operation Manager_Ceased,Ceased,Manager,-,Active,IN,-,-,11,-
+Available_Operation Manager_Non Telecom,Non Telecom,Manager,-,Active,IN,-,-,11,-
+Available_Operation Manager_Prestige,Prestige,Manager,-,Active,IN,-,-,11,-
+Available_Operation Manager_Smiles,Smiles,Manager,-,Active,IN,-,-,11,-
+Available_PM Manager,PM,Manager,-,Active,IN,-,Etisalat Misr,11,-
+Available_PM-Specialist,PM,Specialist,-,Active,IN,-,EGS,7,-
+Available_PM-SPV,PM,Supervisor,-,Active,IN,-,EGS,9,-
+Available_Prestige_Evo,Prestige,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Prestige_Manager,Prestige,Manager,-,Active,IN,-,-,11,-
+Available_Prestige_OP,Prestige,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_QA Manager,Quality Assurance,Manager,-,Active,IN,-,-,11,-
+Available_QA Specialist,Quality Assurance,Specialist,-,Active,IN,-,EGS,7,-
+Available_QR_Manager,Retail Quality,Manager,-,Active,IN,-,-,11,-
+Available_QR_Specialist,Retail Quality,Specialist,-,Active,IN,-,EGS,7,-
+Available_RCB_Evo,RCB,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_RCB_Manager,RCB,Manager,-,Active,IN,-,-,11,-
+Available_RCB_OP,RCB,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Recruitment Specialist,Recruitment,Specialist,-,Active,IN,-,Etisalat Misr,7,-
+Available_Senior Specialist_Budget,Budget,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Available_Senior SPV_Collection,Collection,Supervisor,-,Active,IN,-,EGS,10,-
+Available_Senior SPV_MIS,MIS,Supervisor,-,Active,IN,-,EGS,9,-
+Available_Senior SPV_Training,Trainer,Sr.Supervisor,-,Active,IN,-,EGS,10,-
+Available_Senior SPV_WF,WorkForce,Sr.Supervisor,-,Active,IN,-,EGS,10,-
+Available_Senior_E&Money,E&Money,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Available_SMB BO_Evo,SMB BO,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_SMB BO_Manager,SMB BO,Manager,-,Active,IN,-,-,11,-
+Available_SMB BO_OP,SMB BO,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_SMB IB_Evo,SMB IB,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_SMB IB_Manager,SMB IB,Manager,-,Active,IN,-,-,11,-
+Available_SMB IB_OP,SMB IB,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_SMB Manager,SMB IB,Manager,-,Active,IN,-,-,11,-
+Available_SMB NV_Evo,SMB NV,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_SMB NV_Manager,SMB NV,Manager,-,Active,IN,-,-,11,-
+Available_SMB NV_OP,SMB NV,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_SMB SR_Evo,SMB SR,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_SMB SR_Manager,SMB SR,Manager,-,Active,IN,-,-,11,-
+Available_SMB SR_OP,SMB SR,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_SME_Altamayouz_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Blended_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Ceased_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Collection_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_E&Money_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_ERM_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_IS_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Non Telecom_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Non Voice_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Prestige_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_RCB_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_SMB BO_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_SMB IB_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_SMB NV_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_SMB SR_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Smiles_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Telesales_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_UAT_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_Universal_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_SME_USMB_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Available_Smiles_Evo,Smiles,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Smiles_Manager,Smiles,Manager,-,Active,IN,-,-,11,-
+Available_Smiles_OP,Smiles,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_SPV_Altamayouz,Altamayouz,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Bill Review,Bill Review,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Blended,SR Consumer,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Ceased,Ceased,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Collection,Collection,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_E&Money,E&Money,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_HR,HR,Supervisor,-,Active,IN,-,Etisalat Misr,9,-
+Available_SPV_IS,IS,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_MIS,MIS,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Non Telecom,Non Telecom,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Non Voice,Non Voice,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Prestige,Prestige,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_QA,Quality Assurance,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_QR,Retail Quality,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_RCB,RCB,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_SMB,SMB IB,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_SMB BO,SMB BO,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_SMB IB,SMB IB,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_SMB NV,SMB NV,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_SMB SR,SMB SR,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Smiles,Smiles,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Telesales,Telesales,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Training,Trainer,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_UAT,UAT,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_Universal,Universal,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_USMB,USMB,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SPV_WF,WorkForce,Supervisor,-,Active,IN,-,EGS,9,-
+Available_SR Prestige_OP,SR Prestige,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Sr.Manager_PM,PM,Sr.Manager,-,Active,IN,-,Etisalat Misr,1213,-
+Available_Sr.Manager_SMB,SMB,Sr.Manager,-,Active,IN,-,Etisalat Misr,1213,-
+Available_Telesales AR_OP,Telesales AR,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Telesales ENG_OP,Telesales ENG,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_Telesales Manager,Telesales,Manager,-,Active,IN,-,-,11,-
+Available_Telesales_Manager,Telesales,Manager,-,Active,IN,-,-,11,-
+Available_Telesales_OP,Telesales,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_TL_Altamayouz,Altamayouz,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_BFL_Transfer,BFL,Team Leader,-,Active,Transfer OOUAE,-,EGS,8,-
+Available_TL_Bill Review,Bill Review,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Blended,SR Consumer,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Ceased,Ceased,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Collection,Collection,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_E&Money,E&Money,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_ERM,Altamayouz,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_IS,IS,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Non Telecom,Non Telecom,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Non Voice,Non Voice,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Prestige,Prestige,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_QR,QR,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_RCB,RCB,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_SMB BO,SMB BO,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_SMB IB,SMB IB,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_SMB NV,SMB NV,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_SMB SR,SMB SR,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Smiles,Smiles,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_SR Prestige,SR Prestige,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Telesales,Telesales,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_UAT,UAT,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_Universal,Universal,Team Leader,-,Active,IN,-,EGS,8,-
+Available_TL_USMB,USMB,Team Leader,-,Active,IN,-,EGS,8,-
+Available_Trainer,Trainer,Specialist,-,Active,IN,-,EGS,7,-
+Available_Trainer Senior Specialist,Trainer,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Available_Training & Development Manager,Trainer,Manager,-,Active,IN,-,-,11,-
+Available_Training Manager,Trainer,Manager,-,Active,IN,-,-,11,-
+Available_UAT_Manager,UAT,Manager,-,Active,IN,-,-,11,-
+Available_UAT_OP,UAT,Specialist,-,Active,IN,-,EGS,7,Operation
+Available_Universal Manager,Universal,Manager,-,Active,IN,-,-,12,-
+Available_Universal_Evo,Universal,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_Universal_Manager,Universal,Manager,-,Active,IN,-,-,11,-
+Available_Universal_OP,Universal,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_USMB_Evo,USMB,Advisor,-,Active,IN,-,EGS,7,Evolve
+Available_USMB_Manager,USMB,Manager,-,Active,IN,-,-,11,-
+Available_USMB_OP,USMB,Advisor,-,Active,IN,-,EGS,7,Operation
+Available_WF Manager,WorkForce,Manager,-,Active,IN,-,-,11,-
+Available_WF Sr.Manager,WorkForce,Manager,-,Active,IN,-,-,11,-
+Available_WF-Senior Specialist,WorkForce,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Available_WF-Specialist,WorkForce,Specialist,-,Active,IN,-,EGS,7,-
+Avallable_Trainer,Trainer,Specialist,-,Active,IN,-,EGS,7,-
+Loan_Altamayouz_OP,Altamayouz,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Blended_OP,SR Consumer,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Ceased_OP,Ceased,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Collection_OP,Collection,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_E&Money_OP,E&Money,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_ERM_OP,Altamayouz,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_IS_OP,IS,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Non Telecom_OP,Non Telecom,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Non Voice_OP,Non Voice,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Prestige_OP,Prestige,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_RCB_OP,RCB,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_SMB BO_OP,SMB BO,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_SMB IB_OP,SMB IB,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_SMB NV_OP,SMB NV,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_SMB SR_OP,SMB SR,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Smiles_OP,Smiles,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Telesales AR_OP,Telesales AR,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Telesales ENG_OP,Telesales ENG,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_Telesales_OP,Telesales,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_UAT_OP,UAT,Specialist,-,Active,IN,-,EGS,7,Operation
+Loan_Universal_OP,Universal,Advisor,-,Active,IN,-,EGS,7,Operation
+Loan_USMB_OP,USMB,Advisor,-,Active,IN,-,EGS,7,Operation
+MIS HRO,MIS,-,-,Active,HRO,-,EGS,-,-
+OOH_Altamayouz_OP,Altamayouz,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_Blended_OP,SR Consumer,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_E&money_OP,E&money,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_ERM_OP,Altamayouz,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_IS_OP,IS,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_Prestige_OP,Prestige,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_RCB_OP,RCB,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_SMB IB_OP,SMB IB,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_Smiles_OP,Smiles,Advisor,-,Active,OOH,-,EGS,7,Operation
+OOH_Universal_Evo,Universal,Advisor,-,Active,OOH,-,EGS,7,Evolve
+OOH_Universal_OP,Universal,Advisor,-,Active,OOH,-,EGS,7,Operation
+Promoed_Smiles_OP,Smiles,Advisor,-,Active,IN,-,EGS,7,Operation
+Promoted_Budget Senior Specialist,Budget,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Promoted_Budget Specialist,Budget,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_Budget SPV,Budget,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_ERM_Manager,Altamayouz,Manager,-,Active,IN,-,-,11,-
+Promoted_HR_Specialist,HR,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_MIS Sr.Specialist,MIS,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_MIS-Sr.Specialist,MIS,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Promoted_Operation Manager_Smiles,Smiles,Manager,-,Active,IN,-,-,11,-
+Promoted_PM-Specialist,PM,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_PM-SPV,PM,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_QA-Specialist,Quality Assurance,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_QR_Specialist,Retail Quality,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_Recruitment Specialist,Recruitment,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_Senior SPV_Training,Trainer,Sr.Supervisor,-,Active,IN,-,EGS,10,-
+Promoted_Senior_E&Money,E&Money,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Promoted_SMB BO_Manager,SMB BO,Manager,-,Active,IN,-,-,11,-
+Promoted_SMB IB_Manager,SMB IB,Manager,-,Active,IN,-,-,11,-
+Promoted_SME,SME,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_SPV_Blended,SR Consumer,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_SPV_Collection,Collection,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_SPV_E&Money,E&Money,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_SPV_Prestige,Prestige,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_SPV_QA,Quality Assurance,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_SPV_SMB,SMB IB,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_SPV_SMB SR,SMB SR,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_SPV_Smiles,Smiles,Supervisor,-,Active,IN,-,EGS,9,-
+Promoted_Telesales ENG_OP,Telesales ENG,Advisor,-,Active,IN,-,EGS,7,Operation
+Promoted_TL_Altamayouz,Altamayouz,Team Leader,-,Active,IN,-,EGS,8,-
+promoted_TL_BFL_Transfer,BFL,Team Leader,-,Active,Transfer OOUAE,-,EGS,8,-
+Promoted_TL_Blended,SR Consumer,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_Blended_OP,SR Consumer,Team Leader,-,Active,IN,-,EGS,8,Operation
+Promoted_TL_Ceased,Ceased,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_Collection,Collection,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_E&Money,E&Money,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_ERM,Altamayouz,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_IS,IS,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_Non Telecom,Non Telecom,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_Non Voice,Non Voice,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_Prestige,Prestige,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_QR,QR,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_RCB,RCB,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_SMB BO,SMB BO,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_SMB IB,SMB IB,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_SMB NV,SMB NV,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_SMB SR,SMB SR,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_Smiles,Smiles,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_SR Prestige,SR Prestige,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_Telesales,Telesales,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_UAT,UAT,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_Universal,Universal,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_TL_USMB,USMB,Team Leader,-,Active,IN,-,EGS,8,-
+Promoted_Trainer,Trainer,Specialist,-,Active,IN,-,EGS,7,-
+Promoted_Trainer Senior Specialist,Trainer,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Promoted_WF Manager,WorkForce,Manager,-,Active,IN,-,-,11,-
+Promoted_WF-Senior Specialist,WorkForce,Sr.Specialist,-,Active,IN,-,EGS,8,-
+Promoted_WF-Specialist,WorkForce,Specialist,-,Active,IN,-,EGS,7,-
+Resign_Admin,Administration,Administration,-,ATT,IN,Resign,Etisalat Misr,7,-
+Resign_Ajman_Help Desk,Help Desk,Advisor,-,ATT,Training Phase OOEGS,Resign,EGS,7,-
+Resign_Altamayouz_Manager,Altamayouz,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Altamayouz_OP,Altamayouz,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Bill Review_OP,Bill Review,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Blended_Evo,SR Consumer,Advisor,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_Blended_Manager,SR Consumer,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Blended_OP,SR Consumer,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Budget Senior Specialist,Budget,Sr.Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_Budget Specialist,Budget,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_Ceased_Manager,Ceased,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Ceased_OP,Ceased,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Collection_Manager,Collection,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Collection_OP,Collection,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_E&Money BO_OP,E&Money BO,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_E&Money FL_OP,E&Money FL,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_E&Money_Manager,E&Money,Manager,-,ATT,IN,Resign,-,11,-
+Resign_ERM_Evo,Altamayouz,Advisor,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_ERM_Manager,Altamayouz,Manager,-,ATT,IN,Resign,-,11,-
+Resign_ERM_OP,Altamayouz,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Head_Altamayouz,Altamayouz,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Blended,SR Consumer,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Ceased,Ceased,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Collection,Collection,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_E&Money,E&Money,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_ERM,Altamayouz,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_IS,IS,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Non Telecom,Non Telecom,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Non Voice,Non Voice,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Prestige,Prestige,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_RCB,RCB,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_SMB BO,SMB BO,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_SMB IB,SMB IB,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_SMB NV,SMB NV,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_SMB SR,SMB SR,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Smiles,Smiles,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Telesales,Telesales,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_UAT,UAT,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_Universal,Universal,Head,-,ATT,IN,Resign,-,14,-
+Resign_Head_USMB,USMB,Head,-,ATT,IN,Resign,-,14,-
+Resign_HR_Specialist,HR,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_IS_Evo,IS,Advisor,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_IS_Manager,IS,Manager,-,ATT,IN,Resign,-,11,-
+Resign_IS_OP,IS,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_IT_Specialist,IT,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_MIS-Senior Specialist,MIS,Sr.Specialist,-,ATT,IN,Resign,EGS,8,-
+Resign_MIS-Specialist,MIS,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_MIS-Sr.Specialist,MIS,Sr.Specialist,-,ATT,IN,Resign,EGS,8,-
+Resign_Non Telecom_Manager,Non Telecom,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Non Telecom_OP,Non Telecom,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Non Voice_Evo,Non Voice,Advisor,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_Non Voice_Manager,Non Voice,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Non Voice_OP,Non Voice,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_OOH_Blended_OP,SR Consumer,Advisor,-,ATT,OOH,Resign,EGS,7,Operation
+Resign_OOH_E&money_OP,E&money,Advisor,-,ATT,OOH,Resign,EGS,7,Operation
+Resign_OOH_IS_OP,IS,Advisor,-,ATT,OOH,Resign,EGS,7,Operation
+Resign_OOH_MIS-Senior Specialist,MIS,Sr.Specialist,-,ATT,OOH,Resign,EGS,8,-
+Resign_OOH_Prestige_OP,Prestige,Advisor,-,ATT,OOH,Resign,EGS,7,Operation
+Resign_OOH_QA-Specialist,Quality Assurance,Specialist,-,ATT,OOH,Resign,EGS,7,-
+Resign_OOH_RCB_OP,RCB,Advisor,-,ATT,OOH,Resign,EGS,7,Operation
+Resign_OOH_SMB IB_OP,SMB IB,Advisor,-,ATT,OOH,Resign,EGS,7,Operation
+Resign_OOH_Smiles_OP,Smiles,Advisor,-,ATT,OOH,Resign,EGS,7,Operation
+Resign_OOH_Trainer,Trainer,Specialist,-,ATT,OOH,Resign,EGS,7,-
+Resign_OOH_Universal_OP,Universal,Advisor,-,ATT,OOH,Resign,EGS,7,Operation
+Resign_OOH_WF-Senior Specialist,WorkForce,Sr.Specialist,-,ATT,OOH,Resign,EGS,8,-
+Resign_Operation Manager_Smiles,Smiles,Manager,-,ATT,IN,Resign,-,11,-
+Resign_PM Manager,PM,Manager,-,ATT,IN,Resign,Etisalat Misr,11,-
+Resign_PM-Specialist,PM,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_PM-SPV,PM,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_Prestige_Evo,Prestige,Advisor,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_Prestige_Manager,Prestige,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Prestige_OP,Prestige,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_QA-Specialist,Quality Assurance,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_QR_Specialist,Retail Quality,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_RCB_Manager,RCB,Manager,-,ATT,IN,Resign,-,11,-
+Resign_RCB_OP,RCB,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Recruitment Specialist,Recruitment,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_Senior SPV_Training,Trainer,Sr.Supervisor,-,ATT,IN,Resign,EGS,10,-
+Resign_SMB BO_Manager,SMB BO,Manager,-,ATT,IN,Resign,-,11,-
+Resign_SMB BO_OP,SMB BO,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_SMB IB_Evo,SMB IB,Advisor,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_SMB IB_Manager,SMB IB,Manager,-,ATT,IN,Resign,-,11,-
+Resign_SMB IB_OP,SMB IB,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_SMB NV_Manager,SMB NV,Manager,-,ATT,IN,Resign,-,11,-
+Resign_SMB NV_OP,SMB NV,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_SMB SR,SMB SR,Advisor,-,ATT,IN,Resign,EGS,7,-
+Resign_SMB SR_Manager,SMB SR,Manager,-,ATT,IN,Resign,-,11,-
+Resign_SMB SR_OP,SMB SR,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_SME,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Altamayouz_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Blended_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Ceased_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Collection_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_E&Money_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_ERM_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_IS_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Non Telecom_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Non Voice_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Prestige_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_RCB_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_SMB BO_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_SMB IB_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_SMB NV_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_SMB SR_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Smiles_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Telesales ENG_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Telesales_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_UAT_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_Universal_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_SME_USMB_OP,SME,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_Smiles_Manager,Smiles,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Smiles_OP,Smiles,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_SPV_Altamayouz,Altamayouz,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Blended,SR Consumer,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Ceased,Ceased,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Collection,Collection,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_E&Money,E&Money,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_ERM,Altamayouz,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_HR,HR,Supervisor,-,ATT,IN,Resign,Etisalat Misr,9,-
+Resign_SPV_IS,IS,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Non Telecom,Non Telecom,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Non Voice,Non Voice,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Prestige,Prestige,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_QA,Quality Assurance,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_QR,Retail Quality,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_RCB,RCB,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_SMB BO,SMB BO,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_SMB IB,SMB IB,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_SMB NV,SMB NV,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_SMB SR,SMB SR,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Smiles,Smiles,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Telesales,Telesales,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Training,Trainer,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_UAT,UAT,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_Universal,Universal,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SPV_USMB,USMB,Supervisor,-,ATT,IN,Resign,EGS,9,-
+Resign_SR Prestige_OP,SR Prestige,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Sr.Manager,-,Manager,-,ATT,IN,Resign,Etisalat Misr,12,-
+Resign_Suspended_Prestige_OP,Prestige,Advisor,-,ATT,Suspended,Resign,EGS,7,Operation
+Resign_Telesales AR_OP,Telesales AR,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Telesales ENG_OP,Telesales ENG,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Telesales_Manager,Telesales,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Telesales_OP,Telesales,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_TL_Blended,SR Consumer,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_Ceased,Ceased,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_Collection,Collection,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_E&Money,E&Money,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_IS,IS,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_Non Telecom,Non Telecom,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_Non Voice,Non Voice,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_Prestige,Prestige,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_QR,Retail Quality,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_RCB,RCB,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_SMB BO,SMB BO,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_SMB IB,SMB IB,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_SMB NV,SMB NV,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_SMB SR,SMB SR,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_Smiles,Smiles,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_Telesales,Telesales,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_Universal,Universal,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_TL_USMB,USMB,Team Leader,-,ATT,IN,Resign,EGS,8,-
+Resign_Trainer,Trainer,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_Trainer Senior Specialist,Trainer,Sr.Specialist,-,ATT,IN,Resign,EGS,8,-
+Resign_Training,Training,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Training Manager,Trainer,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Training_Altamayouz,Altamayouz,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Training_Blended,SR Consumer,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Training_Collection_OP,Collection,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Training_Prestige,Prestige,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Training_SMB SR,SMB SR,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Training_Smiles,Smiles,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Training_Telesales AR,Telesales,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Training_universal,Universal,Advisor,-,ATT,Training Phase,Resign,EGS,7,Training
+Resign_Transfer E&money UAE,E&money,Advisor,-,ATT,Training Phase OOEGS,Resign,EGS,7,-
+Resign_Transfer Non Voice UAE,Non Voice,Advisor,-,ATT,Training Phase OOEGS,Resign,EGS,7,-
+Resign_Transfer Prestige UAE,Prestige,Advisor,-,ATT,Training Phase OOEGS,Resign,EGS,7,-
+Resign_Transfer Universal UAE,Universal,Advisor,-,ATT,Training Phase OOEGS,Resign,EGS,7,-
+Resign_Transfer_ To Ajman,Ajman,Advisor,-,ATT,Training Phase OOEGS,Resign,EGS,7,-
+Resign_Transfer_Blended,SR Consumer,Advisor,-,ATT,Training Phase,Resign,EGS,7,-
+Resign_Transfer_OOH_udrive,udrive,Advisor,-,ATT,OOUAE,Resign,EGS,7,-
+Resign_Transfer_TL_E&money UAE,E&money,Team Leader,-,ATT,OOEGS,Resign,EGS,8,-
+Resign_UAT_Evo,UAT,Specialist,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_UAT_Manager,UAT,Manager,-,ATT,IN,Resign,-,11,-
+Resign_UAT_OP,UAT,Specialist,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Universal_Evo,Universal,Advisor,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_Universal_Manager,Universal,Manager,-,ATT,IN,Resign,-,11,-
+Resign_Universal_OP,Universal,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_Unpaid_Altamayouz_OP,Altamayouz,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Blended_OP,SR Consumer,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Ceased_OP,Ceased,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Collection_OP,Collection,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_E&Money_OP,E&Money,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_ERM_OP,Altamayouz,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_IS_OP,IS,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Non Telecom_OP,Non Telecom,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Non Voice_OP,Non Voice,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Prestige_OP,Prestige,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_RCB_OP,RCB,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_SMB BO_OP,SMB BO,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_SMB IB_OP,SMB IB,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_SMB NV_OP,SMB NV,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_SMB SR_OP,SMB SR,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Smiles_OP,Smiles,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Telesales_OP,Telesales,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_UAT_OP,UAT,Specialist,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_Universal_OP,Universal,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_Unpaid_USMB_OP,USMB,Advisor,-,ATT,Unpaid,Resign,EGS,7,Operation
+Resign_USMB_Evo,USMB,Advisor,-,ATT,IN,Resign,EGS,7,Evolve
+Resign_USMB_Manager,USMB,Manager,-,ATT,IN,Resign,-,11,-
+Resign_USMB_OP,USMB,Advisor,-,ATT,IN,Resign,EGS,7,Operation
+Resign_WF manger,WorkForce,Manager,-,ATT,IN,Resign,-,11,-
+Resign_WF-Senior Specialist,WorkForce,Sr.Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_WF-Specialist,WorkForce,Specialist,-,ATT,IN,Resign,EGS,7,-
+Resign_WF_Manager,WorkForce,Manager,-,ATT,IN,Resign,-,11,-
+Site Manager,Site Manager,Site Manager,-,Active,IN,-,Etisalat Misr,-,-
+SME,Trainer,Specialist,-,Active,IN,-,EGS,7,-
+SME_Altamayouz_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Blended_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Ceased_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Collection_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_E&money_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_ERM_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Non Voice_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Prestige_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_SMB IB_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Smiles_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Telesales AR_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Telesales ENG_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+SME_Universal_OP,SME,Specialist,-,Active,IN,-,EGS,7,-
+Suspended_Prestige_OP,Prestige,Advisor,-,Active,Suspended,-,EGS,7,Operation
+Termination_Altamayouz_Evo,Altamayouz,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Altamayouz_OP,Altamayouz,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Blended_Evo,SR Consumer,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Blended_OP,SR Consumer,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Ceased_Evo,Ceased,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Ceased_OP,Ceased,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Collection_Evo,Collection,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Collection_OP,Collection,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_E&Money BO_OP,E&Money BO,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_E&Money FL_OP,E&Money FL,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_ERM_Evo,Altamayouz,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_ERM_OP,Altamayouz,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_IS_Evo,IS,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_IS_OP,IS,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Non Telecom_Evo,Non Telecom,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Non Telecom_OP,Non Telecom,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Non Voice_Evo,Non Voice,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Non Voice_OP,Non Voice,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Prestige_Evo,Prestige,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Prestige_OP,Prestige,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_RCB_OP,RCB,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_SMB BO_Evo,SMB BO,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_SMB BO_OP,SMB BO,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_SMB IB_Evo,SMB IB,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_SMB IB_OP,SMB IB,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_SMB NV_Evo,SMB NV,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_SMB NV_OP,SMB NV,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_SMB SR_Evo,SMB SR,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_SMB SR_OP,SMB SR,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Smiles_Evo,Smiles,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Smiles_OP,Smiles,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Telesales_Evo,Telesales,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Telesales_OP,Telesales,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_UAT_Evo,UAT,Specialist,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_UAT_OP,UAT,Specialist,-,ATT,IN,Termination,EGS,7,Operation
+Termination_Universal_Evo,Universal,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_Universal_OP,Universal,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Termination_USMB_Evo,USMB,Advisor,-,ATT,IN,Termination,EGS,7,Evolve
+Termination_USMB_OP,USMB,Advisor,-,ATT,IN,Termination,EGS,7,Operation
+Training,Training,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training Transfer_ To Ajman,Ajman,Advisor,-,Active,Training Phase OOEGS,-,EGS,7,Training
+Training_Altamayouz,Altamayouz,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Bill Review,Bill Review,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Blended,SR Consumer,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Ceased,Ceased,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Collection,Collection,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_E&Money BO,E&Money BO,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_ERM,Altamayouz,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_IS,IS,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Non telecom,Non telecom,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Non Voice,Non Voice,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Prestige,Prestige,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_QR,Retail Quality,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_RCB,RCB,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_SMB BO,SMB BO,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_SMB IB,SMB IB,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_SMB NV,SMB NV,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_SMB SR,SMB SR,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Smiles,Smiles,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Telesales,Telesales,Advisor,-,Active,Training Phase,-,EGS,7,Training
+training_telesales AR,Telesales AR,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_Telesales ENG,Telesales ENG,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_UAT,UAT,Specialist,-,Active,Training Phase,-,EGS,7,Training
+Training_Universal,Universal,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Training_USMB,USMB,Advisor,-,Active,Training Phase,-,EGS,7,Training
+Transfer Non Voice UAE,Non Voice,Advisor,-,Active,Transfer OOEGS,-,EGS,7,-
+Transfer Prestige UAE,Prestige,Advisor,-,Active,Transfer OOEGS,-,EGS,7,-
+Transfer_Ajman_Help Desk,Help Desk,Advisor,-,Active,Training Phase,-,EGS,7,-
+Transfer_OOH_ER Specialist,ER,Specialist,-,Active,Transfer OOUAE,-,EGS,7,-
+Transfer_OOH_ICT,ICT,Advisor,-,Active,Transfer OOUAE,-,EGS,7,-
+Transfer_OOH_MIS-Sr.Specialist,MIS,Sr.Specialist,-,Active,Transfer OOUAE,-,EGS,8,-
+Transfer_OOH_QA-Specialist,Quality Assurance,Specialist,-,Active,Transfer OOUAE,-,EGS,7,-
+Transfer_OOH_TL_BFL,BFL,Team Leader,-,Active,Transfer OOUAE,-,EGS,8,-
+Transfer_OOH_TL_ICT,ICT,Team Leader,-,Active,Transfer OOUAE,-,EGS,8,-
+Transfer_OOH_TL_Keeta,Keeta,Team Leader,-,Active,Transfer OOUAE,-,EGS,8,-
+Transfer_OOH_TL_udrive,Udrive,Team Leader,-,Active,Transfer OOUAE,-,EGS,8,-
+Transfer_OOH_Trainer,Trainer,Specialist,-,Active,Transfer OOUAE,-,EGS,7,-
+Transfer_OOH_Trainer Sr.Specialist,Trainer,Specialist,-,Active,Transfer OOUAE,-,EGS,7,-
+Transfer_OOH_udrive,udrive,Advisor,-,Active,Transfer OOUAE,-,EGS,7,-
+Transfer_OOH_WF-Sr.Specialist,WorkForce,Sr.Specialist,-,Active,Transfer OOUAE,-,EGS,8,-
+Unpaid_Altamayouz_OP,Altamayouz,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Blended_OP,SR Consumer,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Ceased_OP,Ceased,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Collection_OP,Collection,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_E&Money_OP,E&Money,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_ERM_OP,Altamayouz,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_IS_OP,IS,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Non Telecom_OP,Non Telecom,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Non Voice_OP,Non Voice,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Prestige_OP,Prestige,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_RCB_OP,RCB,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_SMB BO_OP,SMB BO,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_SMB IB_OP,SMB IB,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_SMB NV_OP,SMB NV,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_SMB SR_OP,SMB SR,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Smiles_OP,Smiles,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Telesales ENG_OP,Telesales ENG,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Telesales_OP,Telesales,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_UAT_OP,UAT,Specialist,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_Universal_OP,Universal,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+Unpaid_USMB_OP,USMB,Advisor,-,Active,Unpaid,-,EGS,7,Operation
+WF_HRO,WorkForce,-,-,Active,HRO,-,EGS,-,-
