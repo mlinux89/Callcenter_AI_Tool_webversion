@@ -1,2 +1,2 @@
-# MLinux Callcenter Tool web version
-GNU General Public License v3 - GPLv3 (use/edit/distrib) as you want
+# Manager_db
+Manage all kind of sql databases server or serveless(duckdb/sqlite/mssql/mysql/postgresql)
